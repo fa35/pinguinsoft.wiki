@@ -3,3 +3,8 @@ Aufgabe: Finden sie Alle Zeilen in der angegeben Datei in den ``Königstochter``
 grep -n -E "(Königst|T)ochter" Forschkoenig.txt
 ```
 
+Finden sie alle Nutzer die bash als login-shell nutzen in ``/etc/passwd``. Als root ausführen:
+
+```sh
+grep -n "bash" /etc/passwd
+```
