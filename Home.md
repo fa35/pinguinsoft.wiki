@@ -10,5 +10,5 @@ grep -n "bash" /etc/passwd
 
 Aufgabe 4:
 ```sh
-grep -n ".*a.*e.*i.*o.*u" /usr/share/dict/words
+[bcdfghjklmnpqrstvwxyz]*a[bcdfghjklmnpqrstvwxyz]*e[bcdfghjklmnpqrstvwxyz]*i[bcdfghjklmnpqrstvwxyz]*o[bcdfghjklmnpqrstvwxyz]*u[bcdfghjklmnpqrstvwxyz]*
 ```
